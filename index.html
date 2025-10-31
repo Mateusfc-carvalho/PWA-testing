@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./icons/icon192.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link name="theme-color" content="#000000">
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <title>Manual PWA</title>
+  </head>
+  <body class="bg-slate-700 w-full h-screen flex flex-col justify-between">
+    <header
+      class="w-full sticky top-0 left-0 p-8 bg-slate-900 flex justify-between items-baseline"
+    >
+      <h1 class="text-3xl text-white font-semibold font-mono">
+        PWA<span class="text-red-700">X</span>
+      </h1>
+      <button class="text-4xl text-white">≡</button>
+    </header>
+
+    <main class="w-full mt-2 p-4">
+      <h2 class="text-white text-3xl text-center font-mono my-2">
+        Central Content
+      </h2>
+      <p class="text-white text-sm font-mono text-justify p-4">
+        Lorem ipsum dolor, sit amet consectetur assumenda qui quasi quaerat
+        nemo, magni, laudantium velit exercitationem veniam! Quia?
+      </p>
+      <button
+        class="w-full hover:bg-red-900 text-lg text-white p-2 font-semibold bg-red-700 rounded-xl transition-color duration-200 mx-auto"
+      >
+        Entrar
+      </button>
+      <div>
+        <!-- cards -->
+        <section class="flex justify-center p-8 gap-2">
+          <article class="border border-2 rounded-2xl p-4">
+            <h5 class="text-white text-md font-mono mb-2 font-semibold">
+              Produto1
+            </h5>
+            <p class="text-md text-white font-mono font-semibold my-2">
+              R$ <span class="text-green-300">20,99</span>
+            </p>
+            <button
+              class="bg-red-700 text-sm text-white font-semibold font-mono p-2 rounded-lg"
+            >
+              comprar
+            </button>
+          </article>
+          <article class="border border-2 rounded-2xl p-4">
+            <h5 class="text-white text-md font-mono mb-2 font-semibold">
+              Produto2
+            </h5>
+            <p class="text-md text-white font-mono font-semibold my-2">
+              R$ <span class="text-green-300">21,45</span>
+            </p>
+            <button
+              class="bg-red-700 text-sm text-white font-semibold font-mono p-2 rounded-lg"
+            >
+              comprar
+            </button>
+          </article>
+          <article class="border border-2 rounded-2xl p-4">
+            <h5 class="text-white text-md font-mono mb-2 font-semibold">
+              Produto3
+            </h5>
+            <p class="text-md text-white font-mono font-semibold my-2">
+              R$ <span class="text-green-300">13,50</span>
+            </p>
+            <button
+              class="bg-red-700 text-sm text-white font-semibold font-mono p-2 rounded-lg"
+            >
+              comprar
+            </button>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="w-full h-[100%] p-8 bg-slate-900">
+      <h3 class="text-white text-3xl mb-6 font-bold text-center font-mono my-2">
+        Informações e Contatos
+      </h3>
+
+      <div class="flex justify-between my-4">
+        <!-- div Informações -->
+        <div class="grid grid-cols-1 place-items-start gap-2 w-72">
+          <a href="#" class="text-gray-200 text-sm">Menu</a>
+          <a href="#" class="text-gray-200 text-sm">Área Admin</a>
+          <a href="#" class="text-gray-200 text-sm">templates</a>
+          <a href="#" class="text-gray-200 text-sm">sobre nós</a>
+          <a href="#" class="text-gray-200 text-sm">produtos</a>
+          <a href="#" class="text-gray-200 text-sm">Sair</a>
+        </div>
+        <!-- contatos -->
+        <div class="flex flex-col justify-evenly">
+          <a href="#">
+            <img src="./imgs/whatsapp.svg" alt="whatsapp image" />
+          </a>
+          <a href="#">
+            <img src="./imgs/instagram.svg" alt="whatsapp image" />
+          </a>
+          <a href="#">
+            <img src="./imgs/facebook.svg" alt="whatsapp image" />
+          </a>
+        </div>
+      </div>
+
+      <!-- Direitos -->
+      <h4 class="text-gray-400 text-md">Desenvolvido por Mateus dev.</h4>
+      <p class="text-gray-400 text-sm">
+        todos os direitos reservados © 29/10/2025
+      </p>
+    </footer>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
